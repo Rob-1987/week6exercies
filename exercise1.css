@@ -1,0 +1,68 @@
+.card-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(64, 62, 62);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  max-width: 280px;
+  
+  margin: 0 auto;
+}
+.card {
+  text-align: center;
+  
+}
+.card button {
+  background-color: transparent;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  color: #ccc;
+  cursor: pointer;
+  font-size: 14px;
+  margin: 5px;
+  padding: 10px 15px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+
+.location
+{
+    color: yellowgreen;
+}
+h1 {
+  color: white;
+  font-size: 24px;
+  margin: 10px 0;
+}
+p {
+  color: #ccc;
+  font-size: 16px;
+  text-align: center;
+}
+.profile-image {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+.social-links {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex-wrap: wrap;
+
+}
+.social-links button {
+  margin: 5px;
+  background-color: #333;
+  border: none;
+  outline: none;
+  padding: 10px;
+  color: #ccc;
+}
+body{
+  background-color: rgb(13, 13, 13);
+ 
+}
